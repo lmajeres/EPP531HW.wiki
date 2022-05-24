@@ -1,3 +1,3 @@
-Welcome to Leif's EPP531 Homework!
+Welcome to...
 
-![](https://media2.giphy.com/media/P7JmDW7IkB7TW/giphy.gif?cid=ecf05e47igw58g4pxxhmnzt5pjic9a9ikypbm92im07zx441&rid=giphy.gif)
+![](https://media4.giphy.com/media/pXoNEiskPcERJuceY9/giphy.gif?cid=790b7611bc41b4ef949877f72b94180ecad725376bd26ca5&rid=giphy.gif)
