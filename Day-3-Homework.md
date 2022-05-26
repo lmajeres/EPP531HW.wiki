@@ -13,29 +13,29 @@ Next on the agenda, I need to get the workspace setup to use bwa like we did in 
 >`cd solenopsis_index`
 
 Taking a peek at the genome files we have for Solenopsis using
->`ls -lh /pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta/genome`
-These are the files bwa will use as the index, so let's link them all.
->`ln -s /pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta/genome/UNIL_Sinv_3.0.Chr.fasta* .`
+>`ls -lh /pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta/genome`<br>
+These are the files bwa will use as the index, so let's link them all.<br>
+>`ln -s /pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta* .`
 
-Let's back out of the index now that it's ready, and now in the main day 3 homework directory, we'll link the file we'll need, the assigned reads.
+Let's back out of the index now that it's ready, and in the main day 3 homework directory, we'll link the file we need, the assigned reads.
 >`cd ..`<br>
 >`ln -s /pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta/SRR6922241_1.fastq`
 
 Now we need to load the tools we need to run bwa.
->`spack load bwa`
+>`spack load bwa`<br>
 >`spack load samtools@1.9`
 
 We are finally ready to run bwa. We will use this command:
->`bwa mem -t 6 \
-solenopsis_index/UNIL_Sinv_3.0.fasta \
-SRR6922241_1.fastq \
-| samtools view -bSh \
-| samtools sort  \
--@ 6 \
+>`bwa mem -t 6 \<br>
+solenopsis_index/UNIL_Sinv_3.0.fasta \<br>
+SRR6922241_1.fastq \<br>
+| samtools view -bSh \<br>
+| samtools sort  \<br>
+-@ 6 \<br>
 -o SRR6922241_sorted.bam`
 
 Ok, we have our new sorted bam. Let's run flagstat.
->`samtools flagstat SRR6922241_sorted.bam > SRR6922241_sorted.stats`
+>`samtools flagstat SRR6922241_sorted.bam > SRR6922241_sorted.stats`<br>
 >`cat SRR6922241_sorted.stats`
 
 We can see the number of reads mapped here. Lastly, we'll need to open the html of the fastqc from yesterday to get the number of reads present. To do this, I'll open a new instance of Powershell, cd into my downloads folder, and run:
