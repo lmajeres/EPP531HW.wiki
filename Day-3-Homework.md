@@ -26,13 +26,13 @@ Now we need to load the tools we need to run bwa.
 >`spack load samtools@1.9`
 
 We are finally ready to run bwa. We will use this command:
->`bwa mem -t 6 \<br>
-solenopsis_index/UNIL_Sinv_3.0.fasta \<br>
-SRR6922241_1.fastq \<br>
-| samtools view -bSh \<br>
-| samtools sort  \<br>
--@ 6 \<br>
--o SRR6922241_sorted.bam`
+>`bwa mem -t 6 \`<br>
+`solenopsis_index/UNIL_Sinv_3.0.fasta \`<br>
+`SRR6922241_1.fastq \`<br>
+`| samtools view -bSh \`<br>
+`| samtools sort  \`<br>
+`-@ 6 \`<br>
+`-o SRR6922241_sorted.bam`
 
 Ok, we have our new sorted bam. Let's run flagstat.
 >`samtools flagstat SRR6922241_sorted.bam > SRR6922241_sorted.stats`<br>
