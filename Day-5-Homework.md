@@ -14,7 +14,7 @@ We will also need a reference genome that SnpEff can use. We can download that u
 
 We should be ready to run SnpEff now. I'll use the command
 >`java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Solenopsis_invicta -csvStats SRR6922241_SNP_SnpEff.csv -s SRR6922241_SNP_SnpEff.html SRR6922241_SNP_filtered.vcf > SRR6922241_SNP_SnpEff.vcf`<br>
-java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Solenopsis_invicta -csvStats SRR6922241_Indel_SnpEff.csv -s SRR6922241_Indel_SnpEff.html SRR6922241_Indel_filtered.vcf > SRR6922241_Indel_SnpEff.vcf`
+`java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Solenopsis_invicta -csvStats SRR6922241_Indel_SnpEff.csv -s SRR6922241_Indel_SnpEff.html SRR6922241_Indel_filtered.vcf > SRR6922241_Indel_SnpEff.vcf`
 
 Sadly the genes.txt it output was empty aside from the header. By using
 >`scp lmajeres@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/lmajeres-hw/5_snpeff/*.html .`
