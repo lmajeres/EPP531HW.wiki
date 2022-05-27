@@ -25,7 +25,7 @@ Based on this context, I *THINK* I can just give it the entire thing as the RGPU
 Back to the assignment, I'm going to try running the command to make read groups now.
 >`java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \`<br>
 `                AddOrReplaceReadGroups \`<br>
-`                I=SRR6922241_sorted.bam \``<br>
+`                I=SRR6922241_sorted.bam \`<br>
 `                O=SRR6922241_read_groups.bam \`<br>
 `                RGSM=SRR6922241\`<br>
 `                RGLB=SRR6922241 \`<br>
