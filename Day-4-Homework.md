@@ -119,6 +119,7 @@ I'm gonna run this in a screen in case this takes awhile.
 Looks like it's running ok, so I will detach with Ctrl-AD and check on it tomorrow!
 
 Update: I need to see how many SNPs and Indels I had before and after filtering. To see how many SNPs or Indels are present, I use
->`grep -v "#" SRR6922241_xxx.vcf | wc -l`
+>`grep -v "#" SRR6922241_xxx.vcf | wc -l`<br>
 Running this respectively on SNP_raw, Indel_raw, SNP_filtered, and Indel_filtered.
+
 Unfortunately, I was NOT supposed to mark duplicates, and I lost a TON of variants. So I had 118 SNPs and 22 Indels, with none removed by filtering.
