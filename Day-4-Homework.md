@@ -74,7 +74,7 @@ Separating indels<br>
 `        -select-type INDEL \`<br>
 `        -O SRR6922241_Indel_raw.vcf`<br><br>
 Processing indels<br>
-`/pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \
+`/pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \`<br>
 `        -R UNIL_Sinv_3.0.fasta \`<br>
 `        -V SRR6922241_Indel_raw.vcf \`<br>
 `        -O SRR6922241_Indel_filtered.vcf \`<br>
@@ -117,3 +117,8 @@ I'm gonna run this in a screen in case this takes awhile.
 `        -ERC GVCF`
 
 Looks like it's running ok, so I will detach with Ctrl-AD and check on it tomorrow!
+
+Update: I need to see how many SNPs and Indels I had before and after filtering. To see how many SNPs or Indels are present, I use
+>`grep -v "#" SRR6922241_xxx.vcf | wc -l`
+Running this respectively on SNP_raw, Indel_raw, SNP_filtered, and Indel_filtered.
+Unfortunately, I was NOT supposed to mark duplicates, and I lost a TON of variants. So I had 118 SNPs and 22 Indels, with none removed by filtering.
