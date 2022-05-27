@@ -23,5 +23,5 @@ I was able to obtain the htmls SnpEff made. Looking at the SNP one, I was greete
 ![image](https://user-images.githubusercontent.com/106170740/170765900-d07371de-3384-43bb-878a-7f012ac5384b.png)
 Impressive! An error for every input! Unfortunately, I think I will be unable to get any usable information from this, due to how I processed the data yesterday. But I did learn a lot from this class overall! And I know now that if I'm working with reduced representation sequencing to not use mark duplicates again!
 
-Thanks again y'all! :)
-![](https://media1.giphy.com/media/umn9FvwRlaRoUp2TKv/giphy.gif?cid=790b7611528cf367530f3193703036a944a438ad84e88d98&rid=giphy.gif)
+Thanks again y'all! :)<br>
+<e>![](https://media1.giphy.com/media/umn9FvwRlaRoUp2TKv/giphy.gif?cid=790b7611528cf367530f3193703036a944a438ad84e88d98&rid=giphy.gif)</e>
